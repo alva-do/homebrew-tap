@@ -2,27 +2,27 @@
 class Alvado < Formula
   desc "The alva.do CRM from the command line (quotes, contracts, time, invoices)"
   homepage "https://www.alvado.fr"
-  version "7.0.6"
+  version "7.0.7"
 
   on_macos do
     on_arm do
-      url "https://github.com/alva-do/alvado-cli/releases/download/7.0.6/alvado_darwin_arm64.tar.gz"
-      sha256 "ba79aa605cb68d948ad7c328cb3182ce8fd863a0539423bec575b484dfccc7ed"
+      url "https://github.com/alva-do/alvado-cli/releases/download/7.0.7/alvado_darwin_arm64.tar.gz"
+      sha256 "f60ee122d879b634c7659d92733959e386f6f7a4844465b8eae8059f92edbfeb"
     end
     on_intel do
-      url "https://github.com/alva-do/alvado-cli/releases/download/7.0.6/alvado_darwin_amd64.tar.gz"
-      sha256 "955768c59f03c79e5df18d0718b316a775c234c59452afd242c985ac166036ac"
+      url "https://github.com/alva-do/alvado-cli/releases/download/7.0.7/alvado_darwin_amd64.tar.gz"
+      sha256 "1fb557342e5e1498dde09b1e91c4783cb739c2471d10d04778eeaccbff24a248"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alva-do/alvado-cli/releases/download/7.0.6/alvado_linux_arm64.tar.gz"
-      sha256 "11823f3e2a66d7ba9ed3ca0088e06b93e067d8b72e283f0234cd9741efa733cc"
+      url "https://github.com/alva-do/alvado-cli/releases/download/7.0.7/alvado_linux_arm64.tar.gz"
+      sha256 "27c5347ce20ebb63d1576ba0aed7ea3d64b830b411ede5b12196cfd84e5e80ab"
     end
     on_intel do
-      url "https://github.com/alva-do/alvado-cli/releases/download/7.0.6/alvado_linux_amd64.tar.gz"
-      sha256 "c450b381074dc56243ef419d3a4117f199c4bcaae7acea135ef8b1e366a98557"
+      url "https://github.com/alva-do/alvado-cli/releases/download/7.0.7/alvado_linux_amd64.tar.gz"
+      sha256 "b2517387d89f74070c54da08fcf82615eb79200abc62d4ececba9f30939cfed1"
     end
   end
 
